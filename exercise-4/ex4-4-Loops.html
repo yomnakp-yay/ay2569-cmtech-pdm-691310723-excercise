@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html><body>
+	<h2>Counting to 10</h2>
+	<p id="demoLoops"></p>
+<script>
+	let text = "";
+	for (let i =1;i<=10;i++){
+		if (i === 3){
+			continue;
+		}
+		text +=i+" ";
+	}
+	document.getElementById("demoLoops").innerHTML=text;
+</script></body></html>
